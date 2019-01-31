@@ -22,3 +22,7 @@ As a user I want a basic game so that everyone can play it
 As a player I want games with a reward system so that I can feel a sense of progress.
 
 ## Burndown Chart
+[Burndown Chart](https://docs.google.com/spreadsheets/d/10Eehq6HvKOukgX98Q4uWguIzADw3EimyKgDNr_52OZk/edit?usp=sharing)
+
+***
+
