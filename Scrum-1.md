@@ -4,10 +4,9 @@
 
 
 # # Objectives:
-# # # 1:
 
+# # # 1:
 Improve base html website
- - 
 
 # # # 2:
 Improve base games
