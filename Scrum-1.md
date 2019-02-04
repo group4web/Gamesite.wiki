@@ -1,3 +1,5 @@
+
+***
 ## Photo of Meeting:
 (https://ibb.co/dBmKL5z)
  
@@ -19,5 +21,3 @@ Upload the base games to organization
 Game coder: Jack, Guclu
 
 Website Coder: Andrew
-
-
