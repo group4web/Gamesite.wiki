@@ -1,6 +1,5 @@
 ## Photo of Meeting:
-
-
+![Burndown Chart](https://ibb.co/dBmKL5z)
  
 ## Objectives:
 
