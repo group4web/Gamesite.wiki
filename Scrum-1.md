@@ -1,7 +1,7 @@
 
 ***
-## Photos from Meeting:
-
+## Photo of Meeting:
+![Photo of Meeting](https://github.com/group4web/Gamesite/blob/master/DSCF9246.JPG)
 ## Objectives:
 
 ### 1:
