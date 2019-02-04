@@ -1,8 +1,7 @@
 
 ***
 ## Photo of Meeting:
-(https://ibb.co/dBmKL5z)
- 
+
 ## Objectives:
 
 ### 1:
@@ -16,6 +15,9 @@ Improve base games
 
 ### 3:
 Upload the base games to organization
+
+## Burndown Chart
+![Burndown Chart](https://github.com/Burndown_Chart_1.png).
 
 ## Roles:
 Game coder: Jack, Guclu
