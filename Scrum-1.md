@@ -21,7 +21,7 @@ Improve base games
 Upload the base games to organization
 
 ## Burndown Chart
-![Burndown Chart](https://github.com/Burndown_Chart_1.png).
+![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Burndown_Chart_1.png).
 
 ## Roles:
 Game coder: Jack, Guclu
