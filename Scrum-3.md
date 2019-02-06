@@ -1,5 +1,5 @@
 ## Photo of Meeting:
-
+![Meeting](https://github.com/group4web/Gamesite/blob/master/Meeting_3.JPG)
 ## Sprint Backlog (User Stories):
 
 
