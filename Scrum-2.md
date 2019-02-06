@@ -1,4 +1,5 @@
 ## Photo of Meeting:
+## Burndown Chart:
 ![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Burndown_Chart_2.png)
 ## Sprint Backlog (User Stories):
 ### 1:
