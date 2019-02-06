@@ -7,7 +7,7 @@
 
 
 ## Blocking Issues:
-
+We couldn't get the security system to work so right now it is just for show.
 
 
 ## Objectives:
