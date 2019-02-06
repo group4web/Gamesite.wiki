@@ -1,1 +1,25 @@
-;k
+## Photo of Meeting:
+
+## Sprint Backlog (User Stories):
+
+
+## Progress Review:
+
+
+## Blocking Issues:
+
+
+
+## Objectives:
+1:
+Improving and adding CSS to the base HTML website which contains links to each game.    
+
+2:
+Adding a sign-up system to improve security.
+
+Roles:
+Coders: Jack Wildi, Andrew Morse
+Scrum Master: Andrew Morse
+Tester: Jack Wildi
+Designer: Güçlü Can, Jack Wildi
+Product Owners: Andrew Morse, Güçlü Can
