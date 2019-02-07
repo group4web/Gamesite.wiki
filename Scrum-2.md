@@ -33,5 +33,6 @@ Roles:
 Coders: Jack Wildi, Andrew Morse
 Scrum Master: Andrew Morse
 Tester: Jack Wildi
+Head Programmer: Jack Wildi
 Designer: Gucla Can, Jack Wildi
-Product Owners: Andrew Morse, Gucla Can
+Product Owners:  Gucla Can
