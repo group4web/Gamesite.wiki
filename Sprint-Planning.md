@@ -13,7 +13,7 @@ Jack Wildi, Guclu Can, Andrew Morse,
 As a user, I need a homepage because the product needs to be organized so that I can navigate it easily.
 
 ### User Story 2:
-As a user, I want a friendly and simple website so that I am not intimidated.
+As a user, I want a friendly, simple and visually appealing website so that I am not intimidated.
 
 ### User Story 3:
 As a user, I want a basic game so that everyone can play it 
