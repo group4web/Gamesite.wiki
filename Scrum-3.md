@@ -1,5 +1,8 @@
 ## Photo of Meeting:
 ![Meeting](https://github.com/group4web/Gamesite/blob/master/Meeting_3.JPG)
+
+## Burndown Chart
+![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Sprint3_Chart.png)
 ## Sprint Backlog (User Stories):
 1:
 As a user I need a homepage because the product needs to be organized so that I can navigate it easily.
