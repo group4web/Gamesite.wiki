@@ -5,9 +5,12 @@ Guclu Can
 ### Scrum Master: 
 Andrew Morse
 ### Coder: 
-Jack Wildi, Andrew Morse, Guclu Can
+Jack Wildi(Head Coder), Andrew Morse, Guclu Can
 ### Designer: 
 Jack Wildi, Guclu Can, Andrew Morse,
+
+## Sprint Backlog
+
 
 ### User Story 1: 
 As a user, I need a homepage because the product needs to be organized so that I can navigate between games easily.
