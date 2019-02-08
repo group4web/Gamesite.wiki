@@ -4,7 +4,7 @@
 ![Photo of Meeting](https://github.com/group4web/Gamesite/blob/master/DSCF9251.JPG)
 
 ## Burndown Chart
-![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Burndown_Chart_1.png).
+![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Sprint_Planning_Chart.png).
 
 ## Objectives:
 
