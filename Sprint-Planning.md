@@ -35,16 +35,5 @@ Website / Game IDEAS
 While planning our sprint we have decided to make a website that would feature multiple games. Due to the fact that we already had our own games before we started our sprint.
 
 
-
-### User Story 1: 
-As a user, I need a homepage because the product needs to be organized so that I can navigate between games easily.
-
-### User Story 2:
-As a user, I want a friendly, simple and visually appealing website so that I am not intimidated.
-
-### User Story 3:
-As a user, I want a basic game so that gamers from every age group can play it. 
-
-
 ***
 
