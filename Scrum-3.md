@@ -23,10 +23,10 @@ We couldn't get the security system to work so right now it is just for show.
 
 ## Objectives:
 1:
-Improving and adding CSS to the base HTML website which contains links to each game.    
+Improving and adding CSS to the base HTML website which contains links to each game. 
 
 2:
-Adding a sign-up system to improve security.
+Finish presentation and polish off the wiki.  
 
 Roles:
 Coders: Jack Wildi, Andrew Morse
