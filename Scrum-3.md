@@ -14,6 +14,7 @@ As a user I want a basic game so that everyone can play it
 As a player I want games with a reward system so that I can feel a sense of progress.
 
 ## Progress Review:
+We completed both of our goals from the last scrum. Firstly we were able to improve the visual appeal of the two base websites, and improve functionality by improving the base html. Secondly we were able to implement the login system but not functionally as it does not actually improve security right now it is only for show.
 
 
 ## Blocking Issues:
