@@ -1,7 +1,6 @@
 
 ***
 ## Photos from the Standup Meeting:
-![Photo of Meeting](https://github.com/group4web/Gamesite/blob/master/DSCF9246.JPG)
 ![Photo of Meeting](https://github.com/group4web/Gamesite/blob/master/DSCF9251.JPG)
 
 ## Burndown Chart
