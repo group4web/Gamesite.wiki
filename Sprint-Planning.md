@@ -4,10 +4,10 @@
 Guclu Can
 ### Scrum Master: 
 Andrew Morse
-### Coder: 
-Jack Wildi(Head Coder), Andrew Morse, Guclu Can
-### Designer: 
-Jack Wildi, Guclu Can, Andrew Morse,
+### Head Coder: 
+Jack Wildi
+### Designers: 
+Jack Wildi, Guclu Can, Andrew Morse
 
 ## Sprint Backlog
 
