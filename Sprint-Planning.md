@@ -9,6 +9,9 @@ Jack Wildi
 ### Designers: 
 Jack Wildi, Guclu Can, Andrew Morse
 
+## Burndown Chart
+![Burndown Chart](https://github.com/group4web/Gamesite/blob/master/Sprint_Planning_Chart.png)
+
 ## Sprint Backlog
 
 
@@ -34,9 +37,6 @@ As a user, I want a friendly, simple and visually appealing website so that I am
 ### User Story 3:
 As a user, I want a basic game so that gamers from every age group can play it. 
 
-
-## Burndown Chart
-[Burndown Chart](https://docs.google.com/spreadsheets/d/10Eehq6HvKOukgX98Q4uWguIzADw3EimyKgDNr_52OZk/edit?usp=sharing)
 
 ***
 
